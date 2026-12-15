@@ -1,0 +1,23 @@
+﻿id,name,jersey_name,number,positions,group,role,university,field,preferred_foot,bio_en,bio_kh,photo_url,status
+p1,Choun Chenda,CH. CHENDA,1,GK,Goalkeepers,,,,,,,,published
+p2,Yorn Vanda,VA ANN,2,"LM, RM, CM",Midfielders,,,,,,,,published
+p3,Hun sothsetha,SOTHSETHA,3,"RB, LB",Defenders,,,,,,,,published
+p5,Key Sopheap,SOPK,5,CDM,Midfielders,,,,,,,,published
+p6,Nget Thearith,THEARITH,6,"LB, LW",Defenders,,,,,,,,published
+p7,Pov Sovannvisal,VISAL,7,"AMF, RWF",Midfielders,,,,,,,,published
+p8,That Vitou,TVT,8,"CAM, ST",Midfielders,,,,,,,,published
+p9,Ngoun Leangsim,SIM,9,"RB, RW",Defenders,,,,,,,,published
+p10,Phal Kimheng,HENG,10,"CM, LW",Midfielders,,,,,,,,published
+p11,Khol Senghong,HONG,11,"RB, LB",Defenders,Assistant,,,,,,,published
+p12,SEM Pisei,PISEI,12,CB,Defenders,,,,,,,,published
+p13,Mak Bunleang,BUN LEANG,13,"CB, ST",Defenders,Assistant,,,,,,,published
+p14,Pann Vandet,DET,14,"CB, CDM",Defenders,Captain,,,,,,,published
+p17,Hok Chamroeun,CHAM ROEUN,17,"CB, CM",Defenders,,,,,,,,published
+p18,Lun Sinarith,RITH,18,"RB, LB",Defenders,,,,,,,,published
+p23,Sieb Chanchamnan,CHAMNAN,23,"CB, CF",Defenders,,,,,,,,published
+p26,Try Phearun,RUN,26,"RWF, CAM",Forwards,,,,,,,,published
+p28,Kiv Sokobyly,BYLY,28,"RB, LB",Defenders,,,,,,,,published
+p44,Khin Seyha,SINGH,44,ST,Forwards,,,,,,,,published
+p45,Khun Triyeng,KH. TRIYENG,45,"RB, LB",Defenders,,,,,,,,published
+p68,TENG Techleng,TEX LENG,68,"RB, RDM",Defenders,,,,,,,,published
+p99,Niboth UNG,NIBOTH,99,"FW, LWF",Forwards,,,,,,,,published
