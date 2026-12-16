@@ -1,4 +1,6 @@
-# Cambodian Students FC (CSFC) · Website V1.4.1 (local release candidate)
+# Cambodian Students FC (CSFC) · Website V1.4 (stable)
+
+This repository includes the V1.4.1 optimization patch. See the [development roadmap](ROADMAP.md) for future website and management features.
 
 **ក្រុមបាល់ទាត់និស្សិតកម្ពុជា** · Established 2025 in South Korea · Official sponsor INCO
 [Official website](https://cambodianstudentsfc.github.io/) · [Maintainer guide](AGENTS.md)
