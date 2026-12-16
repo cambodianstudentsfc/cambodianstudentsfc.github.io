@@ -1,6 +1,6 @@
 # CSFC maintainer guide
 
-Maintain the official Cambodian Students FC website. Read [README.md](README.md) for the current versions, routes, public CMS schema and operational boundaries. Website V1.4 is prepared locally. Check the README launch checklist before an approved release. Keep homepage metadata and JSON-LD static, and exclude fragment routes from the sitemap.
+Maintain the official Cambodian Students FC website. Read [README.md](README.md) for the current versions, routes, public CMS schema and operational boundaries. Website V1.4.1 is prepared locally. Preserve original branding PNGs and regenerate WebP copies using the README when artwork changes. Check the README launch checklist before an approved release. Keep homepage metadata and JSON-LD static, and exclude fragment routes from the sitemap.
 
 ## Before editing
 

@@ -1,4 +1,4 @@
-# Cambodian Students FC (CSFC) · Website V1.4 (local release candidate)
+# Cambodian Students FC (CSFC) · Website V1.4.1 (local release candidate)
 
 **ក្រុមបាល់ទាត់និស្សិតកម្ពុជា** · Established 2025 in South Korea · Official sponsor INCO
 [Official website](https://cambodianstudentsfc.github.io/) · [Maintainer guide](AGENTS.md)
@@ -69,13 +69,28 @@ A blank endpoint leaves bundled data in place. Failed requests, ten-second timeo
 
 Live edits do not update public repository copies. For removals, review the published tab, `js/data.js`, `cms/`, linked media and historical exposure with the owner. A stale snapshot can appear on every initial load or during outages. Never rewrite history without approval.
 
-## V1.4 launch checklist
+## V1.4.1 performance and accessibility
+
+Keep the original PNGs for branding and structured data. The header, footer, fixtures and favicon use the 240px WebP crest. The homepage selects a 240px or 640px crest by display size and density. The bundled INCO image uses a 480px WebP. To regenerate these derivatives, run the following from the root with cwebp installed.
+
+```sh
+for width in 240 640; do
+  cwebp -m 6 -sharp_yuv -q 92 -resize "$width" 0 assets/crest.png -o "assets/crest-$width.webp"
+done
+cwebp -m 6 -sharp_yuv -q 92 -resize 480 0 assets/inco.png -o assets/inco-480.webp
+```
+
+At render time, plain versioned Cloudinary uploads use automatic format and quality with a width cap of 800px on mobile, 1280px for wider hero and community photos, or 960px for other desktop photos. Signed URLs, existing transformations and query strings bypass this optimization. If an optimized CMS image fails, the original URL is retried before the existing fallback. Gallery links still open the original. Only the large values numerals use darker gold on white for contrast.
+
+Local Lighthouse 13 homepage comparison against V1.4 commit `e0628d1` using separate localhost previews and default mobile and desktop presets, one run each. Mobile performance rose from 74 to 99 and desktop from 97 to 100. Accessibility rose from 95 to 100 on both. Recheck on production after approved deployment. Keep the existing Google verification file in the published root.
+
+## Launch checklist
 
 The static head in `index.html` supplies the official title, description, canonical URL, Open Graph and X cards, plus linked SportsTeam and WebSite JSON-LD. Only add `sameAs` after confirming official account ownership. The 1200 × 630 [share card](assets/csfc-share.jpg) uses the original crest. Keep the preview URL absolute and update its metadata when replacing the image.
 
 The initial HTML includes bilingual club information. JavaScript renders the full interface, keeps the official homepage title and changes titles on other views. All fragment routes request the same document. Search engines and sharing tools may see only the homepage. Keep the canonical root as the sole sitemap entry. If individual profiles or articles need unique previews later, generate static HTML at stable paths with distinct metadata and retain existing hash links for compatibility.
 
-The hero loads eagerly, secondary images use lazy loading where appropriate and the kit reserves its aspect ratio. Google Fonts use preconnect and swap. CSS and app script URLs carry V1.4 cache keys. Hosting controls response caching. Public CSV requests retain their existing no-store policy. Recheck performance with a cold mobile browser after launch, especially font swaps and layout changes when live data replaces bundled rows.
+The hero loads eagerly, secondary images use lazy loading where appropriate and the kit reserves its aspect ratio. Google Fonts use preconnect and swap. CSS and app script URLs carry V1.4.1 cache keys. Hosting controls response caching. Public CSV requests retain their existing no-store policy. Recheck performance with a cold mobile browser after launch, especially font swaps and layout changes when live data replaces bundled rows.
 
 ### Google Search Console
 
