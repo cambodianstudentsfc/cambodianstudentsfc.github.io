@@ -1,0 +1,46 @@
+/* CSFC V1.3 — compact mobile homepage (append after V1.2 styles). */
+@media (max-width:720px){
+  /* Stable single-line branding in both language modes. */
+  .nav.wrap{height:64px;padding-inline:16px;gap:8px}
+  .nav .brand{flex:1 1 auto;min-width:0;gap:8px;align-items:center}
+  .nav .brand>span{min-width:0}
+  .nav .brand img{width:30px;height:40px;object-fit:contain;flex:0 0 auto}
+  .nav .brand strong{font:800 25px/1.05 'Barlow Condensed','Arial Narrow',Impact,sans-serif;letter-spacing:.5px;white-space:nowrap}
+  .nav .brand small{display:block;font:600 8px/1.35 Inter,Arial,sans-serif;letter-spacing:.6px;white-space:nowrap;margin-top:4px}
+  .nav .lang{margin-left:auto;flex:0 0 auto;padding:6px 9px;font-size:12px;line-height:1.25;min-height:44px}
+  .nav .menu{margin:0;flex:0 0 44px;width:44px;min-height:44px;padding:0;line-height:1}
+  /* The crest leads; the slogan and actions form one compact group. */
+  .hero-grid{min-height:0;grid-template-columns:minmax(0,1fr);gap:14px;padding:25px 18px 28px;text-align:center}
+  .hero-art{order:-1;min-height:0;width:100%;padding:8px 0;isolation:isolate}
+  .hero-art:before{width:132px;max-width:65%;border-color:#c5a46d38;box-shadow:0 0 0 12px #c5a46d08;z-index:-1}
+  .hero-art img{width:clamp(84px,24vw,112px);height:auto;max-height:140px;object-fit:contain;filter:drop-shadow(0 8px 12px #0005)}
+  .hero-art .art-label{display:none}
+  .hero-art img.hero-photo{width:min(100%,480px);height:clamp(130px,42vw,220px);max-height:none;object-fit:cover}
+  .hero-art:has(.hero-photo):before{display:none}
+  .hero .eyebrow{justify-content:center;font-size:10px;line-height:1.5;letter-spacing:1.2px;margin:0 0 10px;display:block}
+  .hero .eyebrow:before{display:none}
+  .hero h1{font-size:clamp(36px,10.5vw,57px);line-height:1.02;letter-spacing:.1px;margin:0 0 12px}
+  .hero .khmer{display:none}
+  .hero .hero-copy{max-width:36ch;margin:0 auto;font-size:14px;line-height:1.55;color:#d2dbe7;overflow-wrap:normal}
+  .hero .actions{display:flex;justify-content:center;gap:8px;max-width:420px;margin:18px auto 0}
+  .hero .actions .btn{flex:1 1 0;min-width:0;min-height:44px;padding:9px 8px;font-size:13px;line-height:1.35;text-align:center;white-space:normal}
+  html[lang=km] .hero .eyebrow{font-size:12px;letter-spacing:0;line-height:1.7}
+  html[lang=km] .hero h1{font-size:clamp(26px,7.4vw,37px);line-height:1.45;letter-spacing:0;margin-bottom:12px}
+  html[lang=km] .hero .hero-copy{font-size:13px;line-height:1.8;max-width:42ch;overflow-wrap:normal}
+  html[lang=km] .hero .actions .btn{font-size:12px;line-height:1.6}
+  .stats-grid>div{min-width:0;padding:12px 4px}
+  .stats b{font:700 29px/1.1 'Barlow Condensed','Arial Narrow',Impact,sans-serif}
+  .stats small{font-size:9px;line-height:1.5;letter-spacing:.5px;margin-top:3px}
+  html[lang=km] .stats small{font-size:10px;letter-spacing:0;line-height:1.65}
+}
+@media(max-width:360px){
+  .nav.wrap{padding-inline:12px;gap:7px}
+  .nav .brand{gap:6px}
+  .nav .brand strong{font-size:23px}
+  .nav .brand small{display:none}
+  .nav .lang{font-size:11px;padding-inline:8px}
+  .hero-grid{padding:20px 14px 24px;gap:11px}
+  .hero-art{padding:5px 0}
+  .hero-art:before{width:115px}
+  .hero .actions .btn{font-size:12px}
+}
